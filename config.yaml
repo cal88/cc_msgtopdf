@@ -1,0 +1,28 @@
+content:
+  include_attachments: false
+  include_empty_cc: false
+  max_body_lines: 0
+  preserve_formatting: true
+directories:
+  input_dir: input_files
+  output_dir: output_files
+output:
+  show_progress: true
+  show_summary: true
+  verbose: false
+pdf:
+  font:
+    family: Courier
+    line_spacing: 12
+    size: 9
+  margins:
+    bottom: 36
+    left: 36
+    right: 36
+    top: 36
+  page_size: letter
+processing:
+  file_pattern: '*.msg'
+  log_level: INFO
+  skip_empty_body: false
+  stop_on_error: false
